@@ -1,0 +1,170 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #ffffff;
+  color: #333;
+}
+
+a {
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background-color: #269b69;
+  color: white;
+  padding: 12px 22px;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+button:hover {
+  background-color: #18784e;
+}
+
+.page-container {
+  padding: 50px 8%;
+  min-height: 75vh;
+}
+
+.page-container h1 {
+  color: #269b69;
+  margin-bottom: 20px;
+  font-size: 32px;
+}
+
+.page-container p {
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+
+.form-container {
+  max-width: 550px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  outline: none;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #269b69;
+}
+
+textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px;
+  margin-top: 30px;
+}
+
+.service-card {
+  padding: 25px;
+  background-color: #f0faf4;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+.service-card h3 {
+  color: #269b69;
+  margin-bottom: 12px;
+}
+
+.animal-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.animal-card {
+  background-color: #f5faf6;
+  border-radius: 12px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s;
+}
+
+.animal-card:hover {
+  transform: translateY(-5px);
+}
+
+.animal-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.animal-card h3 {
+  margin: 15px 0 8px;
+  color: #269b69;
+}
+
+.animal-card p {
+  margin-bottom: 12px;
+}
+
+.search-box {
+  max-width: 450px;
+  margin-top: 15px;
+}
+
+.donation-options {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+@media (max-width: 768px) {
+  .page-container {
+    padding: 30px 5%;
+  }
+
+  .page-container h1 {
+    font-size: 26px;
+  }
+
+  .service-grid,
+  .animal-grid {
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .service-grid,
+  .animal-grid {
+    grid-template-columns: 1fr;
+  }
+
+  button {
+    width: 100%;
+  }
+}
